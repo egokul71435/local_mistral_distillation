@@ -1,6 +1,5 @@
 import pandas as pd
 
-
 # load scibench_results.csv and print accuracy of first 25 rows
 
 df = pd.read_csv("scibench_results.csv")
